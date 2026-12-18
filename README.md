@@ -54,9 +54,9 @@ Each document's opening prose (truncated at `max_length = 512` tokens) was evalu
 
 ### Score Distribution & Model Agreement
 
-![Flesch-Kincaid Readability Distribution](figures/fk_boxplot.png)
+![Flesch-Kincaid Readability Distribution](fk_boxplot.png)
 
-![DeBERTa Readability and Correlation](figures/deberta_and_correlation.png)
+![DeBERTa Readability and Correlation](deberta_and_correlation.png)
 
 * **Correlation (`r = 0.56`):** Flesch-Kincaid and DeBERTa show a moderate-to-strong positive correlation overall, confirming they capture a shared signal of document difficulty—while differing on individual pages.
 * **Why AI Adds Value Over Surface Formulas:** Reference-heavy pages containing bullet lists or CLI flags without trailing periods (such as Cypress `recipes.mdx` and Selenium `cli_options.en.md`) caused Flesch-Kincaid scores to spike above **45.0**, whereas DeBERTa produced far more realistic complexity estimates (**19.7–22.1**).
