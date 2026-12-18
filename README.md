@@ -46,7 +46,7 @@ Each document's opening prose (truncated at `max_length = 512` tokens) was evalu
 | **Cypress** | 11.49 | 10.92 | 11.78 | 11.69 |
 | **Selenium** | 11.81 | 10.95 | 11.64 | 11.40 |
 
-![Average Documentation Grade Level: Traditional vs. AI Model](figures/framework_comparison.png)
+![Average Documentation Grade Level: Traditional vs. AI Model](framework_comparison.png)
 
 **Key Finding:** Both Flesch-Kincaid and DeBERTa independently show that **Playwright's documentation is ~2.3 to 2.5 grade levels easier to read** than both Cypress and Selenium, averaging roughly a 9th-grade reading level compared to late high-school / early-college levels (~11.5–11.8).
 
